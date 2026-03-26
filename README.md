@@ -41,16 +41,6 @@ To design and implement an AI-driven autocorrect tool that enhances text accurac
 
 ---
 
-## 📂 Project Structure
-├── app.py # Flask backend
-├── templates/
-│ └── index.html # Frontend UI
-├── notebook.ipynb # Colab notebook (optional)
-└── README.md
-
-
----
-
 ## ▶️ Usage (Google Colab)
 1. Open the `.ipynb` file in **Google Colab**
 2. Run all cells
@@ -65,12 +55,6 @@ I am goin to teh park.
 
 **Output:**
 I am going to the park.
-
-
----
-
-## 📸 Demo
-*(Add screenshot of your UI here for better presentation)*
 
 ---
 
